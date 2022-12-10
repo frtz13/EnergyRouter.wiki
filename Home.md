@@ -1,0 +1,22 @@
+# Energy Router
+## How it works
+
+The energy meter is supposed to make power consumption information available via an MQTT broker or as a Sensor in Home Assistant.
+
+The Energy Router, which is a Python script running in the background, monitors power measured by the energy meter. When power is injected into the public power grid (the power measurement becomes negative), the Energy Router communicates with a Dimmer device which gradually sends power to a water heater. A closed regulation loop keeps the power injected into the public power grid as low as possible, reacting permanently to the fluctuations in power consumption and power production.
+
+The **Energy Router** is a python script...
+
+- either running inside the Home Assistant AppDaemon environment.
+
+- or running as a standalone program, typically running in the background on your home automation computer (which probably also runs the MQTT broker and your Home Assistant instance).
+
+Which one to choose?
+
+- If you run Home Assistant on top of Home Assistant OS, AppDaemon will be your friend.
+
+- If you are using Home Assistant Supervised, both options are possible.
+
+- If you are using some other kind or home automation system, the standalone version is the only choice.
+
+The **Dimmer** device is composed of a ESP8266 microcontroller and a RobotDyn dimmer. The microcontroller receives commands from the Energy Router via the MQTT broker.
