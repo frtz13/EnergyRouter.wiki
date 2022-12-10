@@ -1,3 +1,5 @@
+# Energy Router
+
 ## How it works
 
 The energy meter is supposed to make power consumption information available via an MQTT broker or, as a Sensor in Home Assistant.
