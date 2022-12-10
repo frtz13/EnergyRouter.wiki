@@ -1,9 +1,9 @@
 # Energy Router
 ## How it works
 
-The energy meter is supposed to make power consumption information available via an MQTT broker or as a Sensor in Home Assistant.
+The energy meter is supposed to make power consumption information available via an MQTT broker or, as a Sensor in Home Assistant.
 
-The Energy Router, which is a Python script running in the background, monitors power measured by the energy meter. When power is injected into the public power grid (the power measurement becomes negative), the Energy Router communicates with a Dimmer device which gradually sends power to a water heater. A closed regulation loop keeps the power injected into the public power grid as low as possible, reacting permanently to the fluctuations in power consumption and power production.
+The Energy Router, a script running in the background, monitors power measured by the energy meter. When power is injected into the public power grid (i.e. power measurement becomes negative), the Energy Router communicates with a Dimmer device, which gradually sends power to a water heater, thus reducing the power injected into the public power grid. A closed regulation loop keeps the injected power as low as possible, reacting permanently to the fluctuations in power consumption and power production.
 
 The **Energy Router** is a python script...
 
