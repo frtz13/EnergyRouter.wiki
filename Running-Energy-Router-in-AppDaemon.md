@@ -42,11 +42,11 @@ logs:
 
 **Notes:**
 
-Make sure to have the required values in your secrets.yaml file.
+- Make sure to have the required values in your secrets.yaml file.
 
-client_topics: if you don't have a good reason to write something else, just leave this parameter as it is. We do not need any subscription to an MQTT topic here, but setting this parameter to "none" will produce annoying warning messages when subscribing to MQTT topics in code.
+- client_topics: if you don't have a good reason to write something else, just leave this parameter as it is. We do not need any subscription to an MQTT topic here, but setting this parameter to "none" will produce annoying warning messages when subscribing to MQTT topics in code.
 
-logs: make sure to create a "logs"-folder in /config/appdaemon to provide a place for the logs.
+- logs: make sure to create a "logs"-folder in /config/appdaemon to provide a place for the logs.
 
 When done, restart AppDaemon.
 
@@ -72,7 +72,7 @@ See README.md for more configuration parameters.
 
 Open the AppDaemon web interface on port 5050. Go to the logs page, select the energyrouter_log.
 
-It should say that Energy Router is disabled.
+You should get a line about Energy Router being disabled.
 
 In energy_router.yaml, set the `go` parameter to 1 and save the file.
 
