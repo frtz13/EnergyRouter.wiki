@@ -19,4 +19,12 @@ Which one to choose?
 
 - If you are using some other kind or home automation system, the standalone version is the only choice.
 
-The **Dimmer** device is composed of a ESP8266 microcontroller and a RobotDyn dimmer. The microcontroller receives commands from the Energy Router via the MQTT broker.
+The **Dimmer** device is composed of a ESP8266 micro controller and a RobotDyn dimmer. The micro controller receives commands from the Energy Router via the MQTT broker.
+
+## Grid power measurement
+
+The energy meter should send the measurement of the consumed/injected power as a payload to the MQTT broker, or should make it available as a Sensor in Home Assistant.
+
+If this task is performed by a Shelly EM, it should be configured to send measurements to the MQTT broker. On the web page of the Shelly EM, go to Internet and Security, Advanced - Developer settings.
+
+The power reading should be positive for consumed power, negative for injected power.
