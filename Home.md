@@ -34,5 +34,5 @@ The power reading should be positive for consumed power, negative for injected p
 
 Choose a RobotDyn AC dimmer board which can handle the amount of current consumed by the water heater (recommended: the 600V / 24A version).
 
-The ESPHome code for the ESP8266 micro controller and the wiring diagram are available in this repository.
+The ESPHome code for the ESP8266 micro controller (waterheater-dimmer.yaml) and the wiring diagram are available in this repository.
 
