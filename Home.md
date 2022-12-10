@@ -28,3 +28,10 @@ The energy meter should send the measurement of the consumed/injected power as a
 If this task is performed by a Shelly EM, it should be configured to send measurements to the MQTT broker. On the web page of the Shelly EM, go to Internet and Security, Advanced - Developer settings.
 
 The power reading should be positive for consumed power, negative for injected power.
+
+## The Dimmer device
+
+Choose a RobotDyn AC dimmer board which can handle the amount of current consumed by the water heater (recommended: the 600V / 24A version).
+
+The ESPHome code for the ESP8266 micro controller and the wiring diagram are available in this repository.
+
