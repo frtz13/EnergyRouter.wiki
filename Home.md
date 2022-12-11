@@ -37,3 +37,5 @@ Choose a RobotDyn AC dimmer board which can handle the amount of current consume
 The ESPHome code for the ESP8266 micro controller (waterheater-dimmer.yaml) and the wiring diagram (dimmer-wiring.pdf) are available in this repository.
 
 The ESPHome code includes a watchdog, which will switch off the dimmer if the Router is not running, i.e. the ESP8266 does not regularly receive a new payload on the "power" topic.
+
+![](../img/dimmer.jpg)
