@@ -39,3 +39,5 @@ The ESPHome code for the ESP8266 micro controller (waterheater-dimmer.yaml) and 
 The ESPHome code includes a watchdog, which will switch off the dimmer if the Router is not running, i.e. the ESP8266 does not regularly receive a new payload on the "power" topic.
 
 [[/images/dimmer.jpg|Dimmer device]]
+
+Behind the dimmer, you can see the 5V power supply board, salvaged from an old telephone charger.
